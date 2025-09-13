@@ -1,0 +1,14 @@
+{
+  "name": "frontend-todolist",
+  "version": "1.0.0",
+  "description": "Frontend da Lista de Tarefas",
+  "main": "index.js",
+  "scripts": {
+    "start": "http-server -p 5500"
+  },
+  "devDependencies": {
+    "http-server": "^20.1.1"
+  },
+  "author": "",
+  "license": "ISC"
+}
